@@ -2,7 +2,7 @@
 
 Sitio de documentación creado con **MkDocs + Material for MkDocs**, con temática de *The Legend of Zelda*.
 
-## 🚀 Instalación local
+##  Instalación local
 
 ```bash
 # 1. Clonar el repositorio
@@ -22,7 +22,7 @@ mkdocs serve
 # → Abre http://127.0.0.1:8000
 ```
 
-## 📦 Publicar en GitHub Pages
+##  Publicar en GitHub Pages
 
 ```bash
 # Publicación manual (una sola vez)
@@ -51,7 +51,7 @@ zelda-docs/
 └── README.md
 ```
 
-## ✅ Requisitos cubiertos
+## Requisitos cubiertos
 
 | Requisito               | Ubicación                            |
 |-------------------------|--------------------------------------|
