@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="200" height="180">
+  <!-- Background transparent -->
+  <!-- Bottom-left triangle -->
+  <polygon points="10,170 100,10 55,90" fill="none" stroke="#c8a400" stroke-width="3"/>
+  <polygon points="10,170 100,170 55,90" fill="#f5d000" opacity="0.9"/>
+  <polygon points="10,170 55,90 100,170" fill="#f5d000" opacity="0.9"/>
+  <!-- Bottom-right triangle -->
+  <polygon points="100,10 190,170 145,90" fill="none" stroke="#c8a400" stroke-width="3"/>
+  <polygon points="100,170 190,170 145,90" fill="#f5d000" opacity="0.9"/>
+  <!-- Top triangle -->
+  <polygon points="55,90 145,90 100,10" fill="#f5d000" opacity="0.9"/>
+  <!-- Outlines -->
+  <polygon points="10,170 100,10 190,170" fill="none" stroke="#c8a400" stroke-width="3"/>
+  <polygon points="55,90 145,90 100,170" fill="#8b6f00" opacity="0.4"/>
+  <!-- Sparkle -->
+  <circle cx="100" cy="85" r="4" fill="white" opacity="0.8"/>
+  <text x="100" y="195" text-anchor="middle" font-family="serif" font-size="11" fill="#8b6f00">Trifuerza</text>
+</svg>
