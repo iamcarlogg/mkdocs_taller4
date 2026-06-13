@@ -1,0 +1,57 @@
+site_name: The Legend of Zelda — Compendium del Héroe
+site_description: Documentación completa sobre ítems, mecánicas y secretos de la saga Zelda
+site_author: Carlo
+site_url: https://tu-usuario.github.io/zelda-docs/
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: green
+      accent: yellow
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: green
+      accent: yellow
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo claro
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.tabs.link
+    - content.code.annotate
+    - content.code.copy
+  icon:
+    logo: material/sword-cross
+
+nav:
+  - Inicio: index.md
+  - Ítems y Equipo:
+      - Armas: items/armas.md
+      - Pociones: items/pociones.md
+  - Mecánicas: mecanicas.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - tables
+  - attr_list
+  - md_in_html
+
+plugins:
+  - search:
+      lang: es
